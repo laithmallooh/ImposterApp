@@ -1,0 +1,9 @@
+{
+  "categories": {
+    "animals": ["lion", "tiger", "elephant", "giraffe", "monkey", "wolf", "fox", "bear", "deer", "rabbit"],
+    "food": ["pizza", "burger", "pasta", "rice", "bread", "cheese", "egg", "chicken", "fish", "salad"],
+    "technology": ["computer", "phone", "tablet", "laptop", "mouse", "keyboard", "monitor", "printer", "camera", "headphones"],
+    "sports": ["football", "basketball", "tennis", "swimming", "running", "cycling", "boxing", "golf", "volleyball", "baseball"],
+    "colors": ["red", "blue", "green", "yellow", "orange", "purple", "pink", "brown", "black", "white"]
+  }
+}

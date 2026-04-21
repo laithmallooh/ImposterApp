@@ -1,0 +1,24 @@
+{
+  "image_categories": {
+    "animals": {
+      "folder": "test_images",
+      "images": ["test_image.jpg"],
+      "description": "Test animals category"
+    },
+    "food": {
+      "folder": "test_images", 
+      "images": ["test_image.jpg"],
+      "description": "Test food category"
+    },
+    "technology": {
+      "folder": "test_images",
+      "images": ["test_image.jpg"],
+      "description": "Test technology category"
+    },
+    "sports": {
+      "folder": "test_images",
+      "images": ["test_image.jpg"],
+      "description": "Test sports category"
+    }
+  }
+}

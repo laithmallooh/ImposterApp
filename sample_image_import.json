@@ -1,0 +1,60 @@
+{
+  "image_categories": {
+    "animals": {
+      "folder": "animals",
+      "images": [
+        "lion.jpg",
+        "tiger.png",
+        "elephant.jpg",
+        "giraffe.png",
+        "monkey.jpg",
+        "zebra.jpg",
+        "bear.jpg",
+        "wolf.jpg"
+      ],
+      "description": "Wild animals from around the world"
+    },
+    "food": {
+      "folder": "food",
+      "images": [
+        "pizza.jpg",
+        "burger.png",
+        "pasta.jpg",
+        "rice.jpg",
+        "bread.jpg",
+        "salad.jpg",
+        "soup.jpg",
+        "cake.jpg"
+      ],
+      "description": "Common food items and dishes"
+    },
+    "technology": {
+      "folder": "technology",
+      "images": [
+        "phone.jpg",
+        "laptop.png",
+        "tablet.jpg",
+        "computer.jpg",
+        "camera.jpg",
+        "headphones.jpg",
+        "speaker.jpg",
+        "mouse.jpg"
+      ],
+      "description": "Modern technology devices"
+    },
+    "sports": {
+      "folder": "sports",
+      "images": [
+        "football.jpg",
+        "basketball.png",
+        "tennis.jpg",
+        "swimming.jpg",
+        "running.jpg",
+        "cycling.jpg",
+        "boxing.jpg",
+        "golf.jpg"
+      ],
+      "description": "Popular sports and activities"
+    }
+  }
+}
